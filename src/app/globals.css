@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "@fortawesome/fontawesome-svg-core/styles.css";
+
+:root {
+  --color-primary: #005287; /* Blue-600 */
+  --color-secondary: #f47c37; /* Purple-600 */
+  --color-accent: #fcd17d; /* Yellow-400 */
+}
